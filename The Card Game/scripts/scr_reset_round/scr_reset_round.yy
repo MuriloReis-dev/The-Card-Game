@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_reset_round",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_reset_round",
+  "parent":{
+    "name":"GameScripts",
+    "path":"folders/Scripts/GameScripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

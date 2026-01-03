@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_analyze_score",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_analyze_score",
+  "parent":{
+    "name":"BotScripts",
+    "path":"folders/Scripts/GameScripts/BotScripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,1 @@
+//draw_text(60, 740, $"{play_timer_count} / {play_timer_value}")
